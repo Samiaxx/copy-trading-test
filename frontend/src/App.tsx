@@ -62,7 +62,7 @@ function App() {
       <section className="hero">
         <p className="eyebrow">Demo</p>
         <h1>Copy Trading Simulator</h1>
-        <p className="subtitle prose prose-2xl">Run a leader order and review copied follower orders with risk checks.</p>
+        <p className="subtitle">Run a leader order and review copied follower orders with risk checks.</p>
       </section>
 
       <section className="grid">
